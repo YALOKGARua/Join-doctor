@@ -1,0 +1,159 @@
+{
+	"menu_id": "jd_options",
+	"parent_menu_id": "blt_options",
+	"title": "jd_options_title",
+	"description": "jd_options_desc",
+	"back_callback": "jd_save",
+	"items": [
+		{
+			"type": "toggle",
+			"id": "jd_enabled",
+			"title": "Enabled",
+			"description": "Master switch.",
+			"callback": "jd_toggle_enabled",
+			"value": "enabled",
+			"default_value": true,
+			"localized": false
+		},
+		{
+			"type": "toggle",
+			"id": "jd_verbose",
+			"title": "Verbose logs",
+			"description": "Write detailed join diagnostics to SuperBLT logs.",
+			"callback": "jd_toggle_verbose",
+			"value": "verbose",
+			"default_value": true,
+			"localized": false
+		},
+		{
+			"type": "toggle",
+			"id": "jd_better_errors",
+			"title": "Better error details",
+			"description": "Append join reason and timings to error dialogs.",
+			"callback": "jd_toggle_better_errors",
+			"value": "better_errors",
+			"default_value": true,
+			"localized": false
+		},
+		{
+			"type": "toggle",
+			"id": "jd_countdown",
+			"title": "Waiting dialog countdown",
+			"description": "Show remaining seconds while waiting for server response.",
+			"callback": "jd_toggle_countdown",
+			"value": "countdown",
+			"default_value": true,
+			"localized": false
+		},
+		{
+			"type": "divider",
+			"size": 12
+		},
+		{
+			"type": "slider",
+			"id": "jd_join_timeout",
+			"title": "Join request timeout (sec)",
+			"description": "Default game uses 20. Increase to reduce false FAILED_CONNECT.",
+			"callback": "jd_set_join_timeout",
+			"value": "join_timeout",
+			"default_value": 45,
+			"min": 15,
+			"max": 120,
+			"step": 1,
+			"localized": false
+		},
+		{
+			"type": "slider",
+			"id": "jd_resend_interval",
+			"title": "Resend interval (sec)",
+			"description": "How often client resends join/auth requests while waiting.",
+			"callback": "jd_set_resend_interval",
+			"value": "resend_interval",
+			"default_value": 2,
+			"min": 1,
+			"max": 5,
+			"step": 1,
+			"localized": false
+		},
+		{
+			"type": "divider",
+			"size": 12
+		},
+		{
+			"type": "toggle",
+			"id": "jd_auto_retry",
+			"title": "Auto retry on FAILED_CONNECT/TIMED_OUT",
+			"description": "Retry joining the same lobby automatically.",
+			"callback": "jd_toggle_auto_retry",
+			"value": "auto_retry",
+			"default_value": false,
+			"localized": false
+		},
+		{
+			"type": "slider",
+			"id": "jd_max_retries",
+			"title": "Max retries",
+			"description": "Maximum retry attempts per join.",
+			"callback": "jd_set_max_retries",
+			"value": "max_retries",
+			"default_value": 2,
+			"min": 0,
+			"max": 5,
+			"step": 1,
+			"localized": false
+		},
+		{
+			"type": "slider",
+			"id": "jd_retry_delay",
+			"title": "Retry delay (sec)",
+			"description": "Delay before retrying join.",
+			"callback": "jd_set_retry_delay",
+			"value": "retry_delay",
+			"default_value": 2,
+			"min": 1,
+			"max": 15,
+			"step": 1,
+			"localized": false
+		},
+		{
+			"type": "divider",
+			"size": 12
+		},
+		{
+			"type": "toggle",
+			"id": "jd_patch_timeouts",
+			"title": "Patch session timeouts",
+			"description": "Increase BaseNetworkSession connection timeouts (helps with unstable links).",
+			"callback": "jd_toggle_patch_timeouts",
+			"value": "patch_timeouts",
+			"default_value": true,
+			"localized": false
+		},
+		{
+			"type": "slider",
+			"id": "jd_conn_timeout",
+			"title": "Connection timeout (sec)",
+			"description": "BaseNetworkSession.CONNECTION_TIMEOUT",
+			"callback": "jd_set_conn_timeout",
+			"value": "conn_timeout",
+			"default_value": 20,
+			"min": 8,
+			"max": 60,
+			"step": 1,
+			"localized": false
+		},
+		{
+			"type": "slider",
+			"id": "jd_loading_timeout",
+			"title": "Loading connection timeout (sec)",
+			"description": "BaseNetworkSession.LOADING_CONNECTION_TIMEOUT",
+			"callback": "jd_set_loading_timeout",
+			"value": "loading_timeout",
+			"default_value": 45,
+			"min": 10,
+			"max": 120,
+			"step": 1,
+			"localized": false
+		}
+	]
+}

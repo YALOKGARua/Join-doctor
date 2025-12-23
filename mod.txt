@@ -1,0 +1,22 @@
+{
+	"name": "Join Doctor",
+	"description": "Diagnostics and stability tweaks for matchmaking join (timeouts, retries, better error details).",
+	"author": "YALOKGAR",
+	"version": "0.1.0",
+	"blt_version": 2,
+	"priority": 65,
+	"color": "120 200 255",
+	"hooks": [
+		{ "hook_id": "lib/setups/menusetup", "script_path": "lua/jd_core.lua" },
+		{ "hook_id": "lib/setups/gamesetup", "script_path": "lua/jd_core.lua" },
+		{ "hook_id": "lib/managers/localizationmanager", "script_path": "lua/jd_loc.lua" },
+		{ "hook_id": "lib/managers/menumanager", "script_path": "lua/jd_menu.lua" },
+		{ "hook_id": "lib/managers/menumanagerdialogs", "script_path": "lua/jd_patch_dialogs.lua" },
+		{ "hook_id": "lib/network/base/clientnetworksession", "script_path": "lua/jd_patch_client.lua" },
+		{ "hook_id": "lib/network/base/networkmanager", "script_path": "lua/jd_patch_networkmanager.lua" },
+		{ "hook_id": "lib/network/base/basenetworksession", "script_path": "lua/jd_patch_session.lua" },
+		{ "hook_id": "lib/network/matchmaking/networkmatchmaking", "script_path": "lua/jd_patch_matchmaking.lua" },
+		{ "hook_id": "lib/network/matchmaking/networkmatchmakingsteam", "script_path": "lua/jd_patch_matchmaking.lua" },
+		{ "hook_id": "lib/network/matchmaking/networkmatchmakingepic", "script_path": "lua/jd_patch_matchmaking.lua" }
+	]
+}
